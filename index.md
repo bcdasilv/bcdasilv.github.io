@@ -1,18 +1,24 @@
 ## About
 
-Bruno C da Silva, PhD. Software engineering enthusiast with endless curiosity about how people (and agents) can better build and evolve software.
+I am a software engineering enthusiast and generally curious about how people (and agents) can better build and evolve software.
 
-Software quality expert and developer at CQSE America, the company behind [Teamscale](https://www.teamscale.com).
+I have navigated my career between academia and industry. 
 
-## Research & Professional Interests
+Currently, I work as a software quality expert and developer at CQSE America, the company behind [Teamscale](https://www.teamscale.com).
 
-- Software Evolution in the Large
-- Software Quality in the Era of Agentic Development
-- Software Metrics
-- Building tools and harness around software quality and agentic software development
+Formerly, I worked as an assistant professor at [Cal Poly](https://www.calpoly.edu/).
+
+## Professional Interests
+
+- Software evolution in the large
+- Software quality in the era of agentic development
+- Software metrics
+- Tools and harness around software quality and agentic software development
+- Leadership in software teams
+- Human aspects in software engineering
 
 ## Links
 
-- [GitHub](https://github.com/bcdasilv)
-- [Google Scholar](https://scholar.google.com/citations?user=teoDxyAAAAAJ&hl=en)
 - [LinkedIn](https://www.linkedin.com/in/bruno-c-da-silva/)
+- [Google Scholar](https://scholar.google.com/citations?user=teoDxyAAAAAJ&hl=en)
+- [Bluesky](https://bsky.app/profile/brunodasilva.bsky.social)
